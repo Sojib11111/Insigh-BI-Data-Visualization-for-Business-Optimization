@@ -6,9 +6,7 @@ This project presents a **Power BI dashboard** designed to analyze business perf
 
 ## 🚀 Project Overview
 
-The goal of this project is to transform raw business data into meaningful insights using **SQL, Power BI, Power Query, and DAX**.  
-
-The dashboard focuses on analyzing **demand, availability, supply shortage, profit, and loss metrics** to understand business efficiency.
+The goal of this project is to transform raw business data into meaningful insights using **SQL, Power BI, Power Query, and DAX. The dashboard focuses on analyzing **demand, availability, supply shortage, profit, and loss metrics** to understand overall business efficiency and operational performance. The report was initially developed and tested in a **test environment** to validate data transformations, DAX measures, and visualizations. After successful validation, the report was **transitioned to the production environment** to ensure reliable and accurate business reporting.
 
 ---
 
@@ -20,6 +18,15 @@ The dashboard focuses on analyzing **demand, availability, supply shortage, prof
 - **Power BI** – Data visualization and dashboard development
 
 ---
+---
+
+## 📷 Dashboard Preview
+
+### Business Optimization Overview
+![Dashboard Overview](Dashboard1.png)
+
+### Profit and Loss Analysis
+![Profit and Loss Dashboard](Dashboard2.png)
 
 ## 📊 Key Dashboard Metrics
 
@@ -54,16 +61,6 @@ The dashboard focuses on analyzing **demand, availability, supply shortage, prof
 
 6. **Deployment**
    - Transitioned the report from **Test Environment to Production**
-
----
-
-## 📷 Dashboard Preview
-
-### Business Optimization Overview
-![Dashboard Overview](Dashboard1.png)
-
-### Profit and Loss Analysis
-![Profit and Loss Dashboard](Dashboard2.png)
 
 ---
 
